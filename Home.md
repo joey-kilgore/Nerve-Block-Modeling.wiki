@@ -1,6 +1,6 @@
 Welcome to the NEURON wiki!
 
-For NEURON setup instructions see :  
+For NEURON setup instructions see :  https://github.com/mrjoeboo123/NEURON/wiki/NEURON-and-Python-Setup
   
 The initial simulation is run by using the NRNGUI.  
 First open the Neuron GUI and set the working directory to the folder all of the code is in.  
