@@ -1,0 +1,11 @@
+Welcome to the NEURON wiki!
+
+For NEURON setup instructions see :  
+  
+The initial simulation is run by using the NRNGUI.  
+First open the Neuron GUI and set the working directory to the folder all of the code is in.  
+  
+When the working directory is set it should list a bunch of files loaded on the console. (if it doesn't you may need to create a new dll by running the mknrndll on the directory)  
+  
+By loading the "CNOW_run.hoc" file, a number of windows will pop up and you will be able to run your simulations.  
+
