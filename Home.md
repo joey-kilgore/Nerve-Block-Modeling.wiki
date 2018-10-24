@@ -9,3 +9,5 @@ When the working directory is set it should list a bunch of files loaded on the 
   
 By loading the "CNOW_run.hoc" file, a number of windows will pop up and you will be able to run your simulations.  
 
+Link to neuron documentation : https://neuron.yale.edu/neuron/static/docs/help/neuron/0nrn.html#Reference
+
