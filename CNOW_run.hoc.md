@@ -7,5 +7,5 @@ The actual code for CNOW_run.hoc is simply just calling multiple other files and
 To actually run the simulation, make sure you already have NEURON installed (see [NEURON and Python Setup](https://github.com/mrjoeboo123/NEURON/wiki/NEURON-and-Python-Setup) for more details). Opening the NRNGUI will launch a main menu, and from there you will need to set your working directory to the folder that you have all the .hoc,.mod files saved. This should say that multiple files were loaded on the Neuron console window. Again using the main menu, load the CNOW_run.hoc file, and you should see multiple windows pop up. These windows are the CNOW simulation environment.  
 
 The RunControl window will allow you to start the initial simulation that is already setup:  
-![](https://github.com/mrjoeboo123/NEURON/blob/master/Wiki/Images/RunContol.PNG)  
+<p align="center"><img align="center" src="https://github.com/mrjoeboo123/NEURON/blob/master/Wiki/Images/RunContol.PNG" alt="drawing" width="200"/></p>
 There are multiple parameters you can set from this window, but the initial values will give you a good starting point. Click 'Init & Run' and the simulation will begin.  
