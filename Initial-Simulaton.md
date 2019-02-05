@@ -11,7 +11,6 @@ This simulation uses the MRG model, with 101 axon nodes.
    
 ***
 
-Make sure you can view the space plot and the spike plot. These are windows titled Graph[1] and Graph[0] respectively. You may need to move windows around before you will find them. (the Graph[1] is under Graph[2] and Graph[3])  
 ## Here is what will happen during the simulation:  
 <p align="center">
 <img src="https://github.com/mrjoeboo123/NEURON/blob/master/Wiki/Images/NodeVoltageMidSimulation.PNG" width="300"/>
