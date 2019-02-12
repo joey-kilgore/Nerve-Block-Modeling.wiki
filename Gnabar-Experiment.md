@@ -1,4 +1,6 @@
 # Gnabar Experiment  
+
+**NOTE** This data and simulations were based off code from [THIS COMMIT](https://github.com/mrjoeboo123/Nerve-Block-Modeling/commit/ad96cb1ab305cb0fb33935477e7e62cd35c04a15) and since then many updates and bugs have been fixed. The biggest fix was the [asymmetry](https://github.com/mrjoeboo123/Nerve-Block-Modeling/issues/17) fix.
 ---
 The purpose of this experiment is to observe the effects that changing the gnabar value (fast sodium conductance). The initial value as seen in the AXNODE.mod file is 3.0 mho/cm2. This value will vary from 2.7 to 3.3 in increments of 0.15 (ie ±10% with increments of 5%). All changes to gnabar will effect the center nodes. The experiment can be run from the [GnabarMultiThread.py](https://github.com/mrjoeboo123/NEURON/blob/master/Python%20Scripts/GnabarMultiThread.py) file.  
   
