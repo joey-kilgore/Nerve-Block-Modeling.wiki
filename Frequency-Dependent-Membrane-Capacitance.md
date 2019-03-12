@@ -6,6 +6,16 @@ The implementation is directly from the work of [Howell, Medina, and Grill](http
 
 # Recreating Results  
 To ensure the implementation was properly working tests were conducted to try and replicate the original work ([Howell, Medina, and Grill](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4582421/)). The two tests recreated were the conduction block threshold tests, and the conduction velocity test (see figures 5b and 6b Myelinated respectively).  
+### Conduction Velocity  
 The conduction velocity test is simple to find and only requires running a single run to find the conduction velocity of each diameter, so no multi-threading was needed to collect the data in a relatively short period of time. The conductionVelocity() proc was improved to include a second test which was used to calculate the velocity from one node to the next, and then average across nodes 20 to 80. The output gives <node number>,<time AP reached node> and then gives the final average velocity.  
-The block threshold tests are much more computationally expensive. To improve the speed, python scripts were written to spread the workload onto multiple threads. Using the master sub-process structure outlined in the [python scripts README.md](https://github.com/joey-kilgore/Nerve-Block-Modeling/blob/master/Python%20Scripts/README.md) the ThresholdMultiThread.py and ThesholdExperiment.py function as the master and sub-process respectively. These sub-processes then call on the findThreshold() proc. The search bounds for the 10um and 15um diameter fiber can be kept at the same value for most frequencies, but the 5.7um diam required using a linear interpolation of a few points, and then creating the bounds based on that. Doing this allowed for testing a smaller range (increasing efficiency).  
+<p align="center">
+<img src="https://github.com/joey-kilgore/Nerve-Block-Modeling/blob/master/Wiki/Frequency-Dependent%20Graphs/ConductionVelocityOriginal.PNG" width="300"/>
+<img src="https://github.com/joey-kilgore/Nerve-Block-Modeling/blob/master/Wiki/Frequency-Dependent%20Graphs/ConductionVelocity.PNG" width="300"/>
+</p>   
 
+### Block Threshold  
+The block threshold tests are much more computationally expensive. To improve the speed, python scripts were written to spread the workload onto multiple threads. Using the master sub-process structure outlined in the [python scripts README.md](https://github.com/joey-kilgore/Nerve-Block-Modeling/blob/master/Python%20Scripts/README.md) the [ThresholdMultiThread.py](https://github.com/joey-kilgore/Nerve-Block-Modeling/blob/master/Python%20Scripts/TresholdMutliThread.py) and [ThesholdExperiment.py](https://github.com/joey-kilgore/Nerve-Block-Modeling/blob/master/Python%20Scripts/ThresholdExperiment.py) function as the master and sub-process respectively. These sub-processes then call on the findThreshold() proc. The search bounds for the 10um and 15um diameter fiber can be kept at the same value for most frequencies, but the 5.7um diam required using a linear interpolation of a few points, and then creating the bounds based on that. Doing this allowed for testing a smaller range (increasing efficiency).  
+<p align="center">
+<img src="https://github.com/joey-kilgore/Nerve-Block-Modeling/blob/master/Wiki/Frequency-Dependent%20Graphs/BlockThresholdOriginal.PNG" width="300"/>
+<img src="https://github.com/joey-kilgore/Nerve-Block-Modeling/blob/master/Wiki/Frequency-Dependent%20Graphs/BlockThreshold.PNG" width="300"/>
+</p>  
