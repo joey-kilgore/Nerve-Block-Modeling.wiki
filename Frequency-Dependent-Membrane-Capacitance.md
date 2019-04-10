@@ -24,3 +24,4 @@ The block threshold tests are much more computationally expensive. To improve th
 
 (Left) Original Image from "Effects of Frequency-Dependent Membrane Capacitance on Neural Excitability" Howell, Medina, Grill  
 (Right) Recreated after implementation  
+**Note that the amplitudes of the recreated graph are half that of the original values. This is because in the code the amplitude is set by the peak value, while the original work shows the peak-to-peak value. Instead of converting, this was left to give a closer representation to the actual settings of the simulation.
