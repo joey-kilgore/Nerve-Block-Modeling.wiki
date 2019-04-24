@@ -1,5 +1,5 @@
 # Why  
-Improve the model's prediction at kHz frequencies. The original MRG model was not directly validated for high frequency stimulation. There has been evidence to show dielectric dispersion in axon membranes dating back to 1974 ([Takashima and Schwan, 1974](https://link.springer.com/content/pdf/10.1007%2FBF01870172.pdf)).  
+Improve the model's prediction at kHz frequencies. The original MRG model was not directly validated for high frequency stimulation. There has been evidence to show dielectric dispersion in axon membranes dating back to 1974 ([Takashima and Schwan, 1974](https://link.springer.com/content/pdf/10.1007%2FBF01870172.pdf)). Including this phenomenon will improve the reliability for modeling this type of stimulation.    
 
 # How  
 The implementation is directly from the work of [Howell, Medina, and Grill](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4582421/). The actual code for this can be found in the freq_dep_capacitance.hoc file. Using NEURON's [LinearMechanism](https://www.neuron.yale.edu/neuron/static/new_doc/modelspec/programmatic/linmod.html), the equations derived are implemented and applied to all compartments in the model. Using the insert_cf() proc, all LinearMechanisms are created and added to the model. **Warning** that currently there is no way to remove this once added.  
