@@ -52,7 +52,10 @@ Calculates the extracellular voltage for a specific compartment. This is an impr
 
 ### setPos()  
 This does the calculations ahead of time that are used to speed up calcVoltageCompartment()  
+It optionally can be passed 2 arguments setPos(newX, newY) which changes the position of the electrode to the passed values.  
 
+### movPos(changeX, changeY)  
+This will allow the user to move the electrode the specified amount in the x and y direction. This will also call setPos() and update the calculations needed for calcVoltageCompartment()  
 ### setAmp(amplitude)  
 Set the amplitude of the electrode. This is supported by the sine, triangle, square, and DC electrode (types = 0,1,2,5 respectively). The amplitude is in nA.  
 
