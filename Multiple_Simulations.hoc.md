@@ -40,3 +40,7 @@ Extremely useful tool, sets the square electrode parameters to match a given fre
 
 ### findMinFreq(resolution)
 This test finds the minimum frequency for which block still occurs. This simply does a binary search and tests if (with a very rough resolution) a block threshold can be found.  
+
+### findMaxGap(dcAmp, hfAmp, freq)  
+Find the maximum gap between a DC pulse (20ms) and sinusoidal high frequency signal where there is still reduction in high frequency onset. The dcAmp determines the amplitude of the DC pulse. The hfAmp and freq determine the amplitude and frequency of the sinusoidal signal, respectively. It should be noted a shortcut is used knowing that a DC pulse will almost always cause a single action potential. If more are generated than this may not work as expected.  
+Returns the minimum gap time (ms)  
