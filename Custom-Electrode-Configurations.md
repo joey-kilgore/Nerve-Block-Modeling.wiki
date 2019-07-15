@@ -68,5 +68,8 @@ Set the duration of the electrode. This is supported by sine, triangle, square, 
 ### setDel(delay)  
 Set the delay of the electrode. This is supported by sine, triangle, square, and DC electrodes (types 0,1,2,5 respectively). the delay is in ms.  
 
+### oppPolarity()  
+Sets the electrode to have the opposite amplitude values given to it. This is used when having multiple electrodes of opposite polarity when doing block threshold calculations. Because the BT tests automatically set all electrodes to the same amplitude, using this they will get set to opposite polarity. Calling this method a second time will turn the polarity back to normal.  
+
 ### printData()  
 Output data about the electrode. Includes the index, model, and position.
