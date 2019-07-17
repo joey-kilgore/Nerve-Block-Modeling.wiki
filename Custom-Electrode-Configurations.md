@@ -71,5 +71,26 @@ Set the delay of the electrode. This is supported by sine, triangle, square, and
 ### oppPolarity()  
 Sets the electrode to have the opposite amplitude values given to it. This is used when having multiple electrodes of opposite polarity when doing block threshold calculations. Because the BT tests automatically set all electrodes to the same amplitude, using this they will get set to opposite polarity. Calling this method a second time will turn the polarity back to normal.  
 
+### getAmp()  
+Returns the amplitude of the electrode (in nA).  
+
+### getFreq()  
+Returns the frequency of the electrode (in Hz).  
+
+### getDur()  
+Returns the duration of the electrode (in ms).  
+
+### getDel()  
+Returns the delay of the electrode (in ms).  
+
+### getXPos()  
+Returns the X position of the electrode (in um).  
+
+### getYPos()  
+Returns the Y position of the electrode (in um).  
+
 ### printData()  
-Output data about the electrode. Includes the index, model, and position.
+Output data about the electrode. Includes the index, model, and position.  
+
+### printDataAdvanced()  
+Output data about the electrode. Includes the index, model, position, amplitude, frequency, duration, and delay.
