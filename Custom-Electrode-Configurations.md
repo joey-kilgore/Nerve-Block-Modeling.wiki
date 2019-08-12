@@ -9,14 +9,18 @@ To have the ability to create and delete electrodes as necessary, some basic dat
 
 ---
 ## Electrode Controller Procs  
-### outputElectrodeSetup()  
-This method will be useful in finding which indices were used for which electrodes. The indices are needed when calling other methods, or accessing the electrode directly.  
 
 ### turnOnCustomElectrodes()  
 Sets the simulation environment to use the custom electrode setups instead of the standard electrodes.  
 
 ### turnOffCustomElectrodes()  
 Sets the simulation environment to use the standard electrode setup instead of the custom one.  
+
+### outputElectrodeSetup()  
+This method will be useful in finding which indices were used for which electrodes. The indices are needed when calling other methods, or accessing the electrode directly.  
+
+### saveElectrodeConfig()  
+Save the current electrode configuration to a config.ses file. This can then be loaded at a later time through NEURON by simply loading the .ses file (In NEURON Main Menu click File -> Load Session).  
 
 ### createElectrode(type, xpos, ypos)  
 Creates a new electrode which is added into the next available position in the electrodes[100] array. The type is an integer which corresponds to the electrode you would like to create:  
@@ -88,6 +92,9 @@ Returns the X position of the electrode (in um).
 
 ### getYPos()  
 Returns the Y position of the electrode (in um).  
+
+### getModelNum()  
+Returns the model number corresponding to what type of electrode model is used. See createElectrode above.  
 
 ### printData()  
 Output data about the electrode. Includes the index, model, and position.  
