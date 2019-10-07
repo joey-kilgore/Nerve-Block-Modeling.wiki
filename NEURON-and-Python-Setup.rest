@@ -6,7 +6,7 @@ Resources :
 
 Download Neuron : https://neuron.yale.edu/neuron/download
 
-Download Anaconda : https://www.anaconda.com/download/ Python 2.7 Version
+Download Anaconda : https://www.anaconda.com/download/ Python 3 Version
 
 Video Tutorial : https://www.youtube.com/watch?v=jWjiPWG3DKY++++
 
@@ -25,7 +25,7 @@ Download Visual Studio Code : https://code.visualstudio.com/download
     
 2. Download Anaconda
   a. Goto the link above
-  b. Download Anaconda, Python 2.7 Version
+  b. Download Anaconda, Python 3 Version
   c. Launch installer
   d. Go through installer, select all defaults
     i. Make sure on the Advanced Options page both checkboxes are checked
