@@ -44,3 +44,7 @@ This test finds the minimum frequency for which block still occurs. This simply 
 ### findMaxGap(dcAmp, hfAmp, freq)  
 Find the maximum gap between a DC pulse (20ms) and sinusoidal high frequency signal where there is still reduction in high frequency onset. The dcAmp determines the amplitude of the DC pulse. The hfAmp and freq determine the amplitude and frequency of the sinusoidal signal, respectively. It should be noted a shortcut is used knowing that a DC pulse will almost always cause a single action potential. If more are generated than this may not work as expected.  
 Returns the minimum gap time (ms)  
+
+### findMaxCarryover()  
+Find the max gap after high frequency stimulation is turned off and block still occurs.  
+Returns the max gap time (ms)
