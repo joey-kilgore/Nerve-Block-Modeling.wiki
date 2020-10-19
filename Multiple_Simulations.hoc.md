@@ -48,3 +48,6 @@ Returns the minimum gap time (ms)
 ### findMaxCarryover()  
 Find the max gap after high frequency stimulation is turned off and block still occurs.  
 Returns the max gap time (ms)
+
+### findFiringFreq(minFreq, maxFreq, freqInc, teestAmp, waveformType)  
+Runs simulations with a specified stimulation frequency and amplitude and measures the firing frequency of the axon. Outputs are given to the console to show the firing frequency and the AP firing times to analyze whether the generated pulses are consistent or bursting patterns. See custom electrode configuration docs for what number should be used for the waveformType.
