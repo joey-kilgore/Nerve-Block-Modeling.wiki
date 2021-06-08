@@ -1,5 +1,8 @@
 Welcome to the NEURON wiki!
 
+For a tutorial of this repo checkout this [video series](https://www.youtube.com/playlist?list=PL-HiS65yepm4Jo8OU-ZKYyLbT7wxt7Kjr)  
+[![Alt text](https://img.youtube.com/vi/x_7h8PEnu6I/0.jpg)](https://www.youtube.com/watch?v=x_7h8PEnu6I)
+
 For NEURON setup instructions see :  https://github.com/joey-kilgore/Nerve-Block-Modeling/wiki/NEURON-and-Python-Setup
   
 The initial simulation is run by using the NRNGUI.  
